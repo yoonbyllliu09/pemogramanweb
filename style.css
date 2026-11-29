@@ -417,11 +417,60 @@ footer {
     line-height: 1.5;
 }
 
-/* 13. WADAH GOOLE MAPS*/
+
 .map-container {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
     line-height: 0;
+}
+
+/*PENATAAN INPUT DINAMIS PADA HALAMAN KONTAK*/
+.dynamic-input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.input-dynamic  {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/*TOOMBOL TAMBAH LINK*/
+.btn-tambah {
+    background-color: #C686DD;
+    color: #4B1F6F;
+    border: 1px dashed #333333;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.btn-tambah :hover {
+    background-color: #d0d0d0;
+}
+
+/*TOMBOL HAPUS BARIS*/
+.btn-hapus {
+    background-color: #d0d0d0;
+    color: #C686DD;
+    border: 1px solid #333333;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-hapus :hover {
+    background-color: #d0d0d0;
 }
