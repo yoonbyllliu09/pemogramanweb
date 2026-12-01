@@ -18,14 +18,14 @@ function pesanPaket(namaPaket, harga) {
 }
 
 // 2. fungsi simulasi hitung eestimasi biaya
-function hitungESTIMASI() {
+function HitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
     let hasiltext = document.getElementById("hasil-estimasi");
 
     // validasi pemilihan paket dasar
     if (!paketSelect.value) {
-        alert("peringatan: silahkan pilih salah satu pakeet layanan terlebih dahulu!");;
+        alert("peringatan: silahkan pilih salah satu pakeet layanan terlebih dahulu!");
         return;
     }
 
@@ -53,7 +53,7 @@ function tambahInputLink() {
 
     // 2. buat elemen baris wrapper baru (<div>)
     let divBaru = document.createElement("div");
-    divBaru.className = "dynamic--input-row";
+    divBaru.className = "dynamic-input-row";
     divBaru.id = "referensi-row" + jumlahLink;
 
     // 3. masukkan template HTML untuk inputan baru beserta tombol hapus

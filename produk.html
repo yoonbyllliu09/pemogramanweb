@@ -118,6 +118,34 @@
 
             </div>
           </section>
+          <section class="section" style="background: #fff; padding: 25px; border-radius: 10px; border: 1px solid #e0e0e0; max-width: 600px; margin: 30px auto;">
+            <h3 style="text-align: center; margin-bottom: 15px;">Simulasi Estimasi Biaya Layanan</h3>
+
+            <div class="form-group">
+                <label for="pilihan-paket">Pilihan paket dasar:</label>
+                <select id="pilihan-paket">
+                    <option value="">--pilih paket dasar--</option>
+                    <option value="1500000">Landing page silver (Rp 1.500.000)</option>
+                    <option value="3000000">website bisnis Gold (Rp 3.000.000)</option>
+                    <option value="5000000">paket platinum full (Rp 5.000.000)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="layanan-tambahan">kecepatan pengerjaan / add-ons:</label>
+                <select id="layanan-tambahan">
+                    <option value="0">standar (normal - Rp 0)</option>
+                    <option value="500000">Optimasi SEO on-page ( +Rp 500.000)</option>
+                    <option value="750000">pengerjaan kilat express (+ Rp 750.000)</option>
+                </select>
+            </div>
+
+            <button type="button" class="btn-primary" style="width: 100%; cursor: pointer;" onclick="hitungEstimasi()">hitung Total Estimasi</button>
+
+            <p style="margin-top: 15px; text-align: center; font-size: 1.1rem;">
+                perkiraan total: <strong id="hasil-estimasi">Rp 0</strong>
+            </p>
+          </section>
     </main>
 
     <!-- FOOTER GOBAL -->
@@ -126,64 +154,9 @@
             <p>&copy; 2026 poliban digicraft studio - hak cipta dilindungi undang-undang</p>
         </div>
      </footer>
+
     <hr>
-    <section>
-        <h2>portofolio & karya unggulan kami</h2>
-
-        <p>
-            <img src="pc suga.jpg" alt="mockup desain" width="450">
-            <br>
-            <em>gambar 1: agustd d-day photocard the original DVD digital PC official photocard</em>
-        </p>
-    </section>
-    <hr>
-    <section>
-        <h2>paket photocard suga d-day</h2>
-        <p>pilih paket layanan terbaik sesuai kebutuhan bisnis digital anda:</p>
-
-        <table border="1" cellpadding="8" cellspacing="0">
-            <thead>
-                <tr bgcolor="#E6E6FA">
-                <th colspan="4"><font>DAFTAR HARGA PER PHOTOCRAD
-
-                </tr>
-                <tr bgcolor="#F4F7F6">
-                    <th>kategori layanan</th>
-                    <th>nama paket</th>
-                    <th>fasilitas utama</th>
-                    <th>estimasi biaya</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td rowspan="2"><b>kategori pc</b>
-                        <td>landing page silver</td>
-                        <td>1 halaman, kontak form, integrasi chat</td>
-                        <td>Rp 1.500.000</td>
-                </tr>
-                <tr>
-                    <td>website bisnis digital</td>
-                    <td>5 halaman, SOE dasar, galeri produk dinamis</td>
-                    <td>Rp 3.000.000</td>
-                </tr>
-                <tr>
-                    <td rowspan="2"><b>content creator</b></td>
-                    <td>sosmed bronze</td>
-                    <td>12 konten feed, copywriting dasar</td>
-                    <td>Rp. 1.000.000</td>
-                </tr>
-                <tr>
-                    <td>sosmed premium</td>
-                    <td>30 konten + reels, riset hastag, admin sosmed</td>
-                    <td>Rp. 2.500.000</td>
-                </tr>
-            </tbody>
-
-        </table>
-    </section>
-    <footer>
-        <hr>
-        <p align="center">&copy; 2026 poliban Digicfrat studio - hak cipta dilindungi undang-undang</p>
-    </footer>
+   <script src="script.js"></script>
+    
 </body>
 </html>
