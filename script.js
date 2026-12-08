@@ -18,19 +18,19 @@ function pesanPaket(namaPaket, harga) {
 }
 
 // 2. fungsi simulasi hitung eestimasi biaya
-function HitungEstimasi() {
+function hitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
-    let hasiltext = document.getElementById("hasil-estimasi");
+    let hasiltext = document.getElementById("Hasil-estimasi");
 
     // validasi pemilihan paket dasar
     if (!paketSelect.value) {
-        alert("peringatan: silahkan pilih salah satu pakeet layanan terlebih dahulu!");
+        alert("peringatan: silahkan pilih salah satu paket layanan terlebih dahulu!");
         return;
     }
 
-    let hargaDasar = parseInt(paketSelect.value);
-    let biayaTambahan = parseInt(addonSelect.value);
+    let hargaDasar = parseInt(paketSelect.value) || 0;
+    let biayaTambahan = parseInt(addonSelect.value) || 0;
     let total = hargaDasar + biayaTambahan;
 
     // tampilan hasil ke DOM dengan format rupiah 
