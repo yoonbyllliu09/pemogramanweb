@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(155deg, #f5f0ff 0%, #ebe1ff 55%, #f8f3ff 100%);
+    color: #3d354e;
+    line-height: 1.65;
+    padding: 36px 18px;
+}
+
+/* Membungkus isi body menjadi kartu utama CV */
+body > * {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ffffff;
+    border-left: 1px solid #e7dcff;
+    border-right: 1px solid #e7dcff;
+    padding-left: 36px;
+    padding-right: 36px;
+}
+
+/* Bagian atas kartu: foto, nama, dan jabatan */
+body > img {
+    display: block;
+    width: 145px;
+    height: 165px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 22px;
+    border: 4px solid #decfff;
+    box-shadow: 0 10px 24px rgba(132, 102, 199, 0.2);
+    padding-left: 0;
+    padding-right: 0;
+    margin-top: 0;
+    padding-top: 34px;
+    background-clip: content-box;
+}
+
+body > h1 {
+    font-size: 2rem;
+    color: #4c3575;
+    padding-top: 16px;
+    padding-bottom: 2px;
+    letter-spacing: -0.3px;
+}
+
+body > h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #8c6cd6;
+    padding-bottom: 18px;
+}
+
+/* Kotak informasi kontak (div pertama setelah h3) */
+body > h3 + div {
+    background-color: #faf7ff;
+    border: 1px solid #e6daff;
+    border-left: 5px solid #a688ea;
+    border-radius: 16px;
+    padding: 14px 18px;
+    margin-top: 0;
+    margin-bottom: 26px;
+    box-shadow: 0 6px 16px rgba(132, 102, 199, 0.06);
+}
+
+body > h3 + div p {
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+}
+
+body > h3 + div p:last-child {
+    margin-bottom: 0;
+}
+
+body > h3 + div strong {
+    color: #5b3f8c;
+}
+
+/* Judul bagian (Profil, Pendidikan, Pengalaman, Kemampuan) */
+body > h2 {
+    font-size: 1.2rem;
+    color: #4c3575;
+    padding-top: 12px;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #eadfff;
+    position: relative;
+}
+
+body > h2::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #9b7de6;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Paragraf isi di dalam kartu */
+body > p {
+    font-size: 0.95rem;
+    color: #463e58;
+    background-color: #fcfaff;
+    border: 1px solid #efe8ff;
+    border-radius: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+}
+
+/* Daftar pengalaman (ul pertama) */
+body > h2 + p + ul {
+    list-style: none;
+    background-color: #faf7ff;
+    border: 1px solid #e7dcff;
+    border-radius: 16px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+}
+
+body > h2 + p + ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+}
+
+body > h2 + p + ul li:last-child {
+    margin-bottom: 0;
+}
+
+body > h2 + p + ul li::before {
+    content: "•";
+    position: absolute;
+    left: 4px;
+    color: #9b7de6;
+    font-weight: bold;
+}
+
+/* Daftar kemampuan (ul terakhir) menjadi susunan kartu kecil lembut */
+body > ul:last-of-type {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 6px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #e7dcff;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 18px 40px rgba(88, 63, 138, 0.08);
+}
+
+body > ul:last-of-type li {
+    background-color: #f2ebff;
+    color: #4c3575;
+    border: 1px solid #dccbff;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    body > * {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
