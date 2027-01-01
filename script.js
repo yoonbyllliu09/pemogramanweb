@@ -21,7 +21,7 @@ function pesanPaket(namaPaket, harga) {
 function hitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
-    let hasiltext = document.getElementById("Hasil-estimasi");
+    let hasilText = document.getElementById("Hasil-estimasi");
 
     // validasi pemilihan paket dasar
     if (!paketSelect.value) {
@@ -29,13 +29,13 @@ function hitungEstimasi() {
         return;
     }
 
-    let hargaDasar = parseInt(paketSelect.value) || 0;
-    let biayaTambahan = parseInt(addonSelect.value) || 0;
+    let hargaDasar = parseInt(paketSelect.value);
+    let biayaTambahan = parseInt(addonSelect.value);
     let total = hargaDasar + biayaTambahan;
 
     // tampilan hasil ke DOM dengan format rupiah 
-    hasiltext.innerText = "Rp " + total.toLocaleString("id-ID");
-    hasiltext.style.color = "#008080"; //AAKSEN WARNA TEAL POLIBAN
+    hasilText.innerText = "Rp " + total.toLocaleString("id-ID");
+    hasilText.style.color = "#008080"; //AAKSEN WARNA TEAL POLIBAN
 }
 
 
